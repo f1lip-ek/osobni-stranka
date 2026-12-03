@@ -1,3 +1,61 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  color: black;
+  line-height: 1.6;
+  background-color: white;
+
+  display: grid;
+  max-width: 70rem;
+  margin: 0 auto;
+
+}
+h2{
+  text-align: center;
+}
+img{
+  width: 17rem;
+  height: auto;
+  margin: 0.25rem;
+  image-rendering: auto;
+}
+
+#o-mne-obsah{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  #o-mne-text{
+    width: 40rem;
+    margin: .5rem;
+  }
+  img{
+    width: 5rem;
+    height: 100%;
+    margin-top: 2rem;
+  }
+}
+
+#projekty-jake{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+
+  .card{
+    border: 1px solid black;
+    padding: .5rem;
+    margin: .5rem;
+  }
+}
+
+#dovednosti{
+  text-align: center;
+
+}
 @media (min-width: 40em) {
   /* TODO */
 }

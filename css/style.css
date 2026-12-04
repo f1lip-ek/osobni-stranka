@@ -19,8 +19,16 @@ a{
   text-decoration: none;
   color: black;
 }
+header, section, footer{
+  border: 3px solid blueviolet;
+  margin: 0 0 2.5rem 0;
+}
+footer{
+  margin: 0;
+}
 .site-header{
   background-color: forestgreen;
+
   #introduction{
     margin: 1rem 5rem 1rem 5rem;
     text-align: center;

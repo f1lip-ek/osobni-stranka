@@ -21,9 +21,6 @@ a{
 }
 .site-header{
   background-color: forestgreen;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
   #introduction{
     margin: 1rem 5rem 1rem 5rem;
     text-align: center;

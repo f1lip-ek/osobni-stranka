@@ -22,6 +22,7 @@ a{
 header, section, footer{
   border: 3px solid blueviolet;
   margin: 0 0 2.5rem 0;
+  padding: 0 1.5rem 1rem 1.5rem;
 }
 footer{
   margin: 0;

@@ -105,7 +105,19 @@ img{
 
 #dovednosti{
   text-align: center;
-
+  table{
+    border: 3px solid black;
+    border-collapse: collapse;
+    margin: .25rem auto;
+    thead{
+      background-color: lightgray;
+    }
+    th, td {
+      border: 1px solid rgb(160 160 160);
+      padding: .75rem;
+      text-align: center;
+    }
+  }
 }
 @media (min-width: 40em) {
   /* TODO */

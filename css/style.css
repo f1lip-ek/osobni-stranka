@@ -36,26 +36,22 @@ a{
     gap: 1rem;
     border-radius: 9px;
     padding: 0.5rem;
-    .skip-link{
-      font-size: x-large;
-      border: none;
-      margin: .75rem;
-    }
-    .skip-link:hover, .skip-link:focus {
-      color: cyan;
-    }
-    .link_border{
-      transition: background-color .6s ease;
-      text-decoration: none;
-      display: flex;
-      padding: .3rem .5rem;
-      border: 3px solid black;
-      border-radius: 15px;
-    }
-    .link_border:hover, .link_border:focus {
-      background-color: cyan;
-    }
   }
+}
+.skip-link{
+  justify-self: center;
+  margin: .5rem;
+}
+.link_border{
+  transition: background-color .6s ease;
+  text-decoration: none;
+  display: flex;
+  padding: .3rem .5rem;
+  border: 3px solid black;
+  border-radius: 15px;
+}
+.link_border:hover, .link_border:focus {
+  background-color: cyan;
 }
 h2{
   text-align: center;

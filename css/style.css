@@ -15,6 +15,46 @@ body {
   margin: 0 auto;
 
 }
+/*.skip-link{*/
+/*  display: none;*/
+/*}*/
+a{
+  text-decoration: none;
+  color: black;
+}
+.site-header{
+  background-color: forestgreen;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    border-radius: 9px;
+    padding: 0.5rem;
+    .skip-link{
+      font-size: x-large;
+      border: none;
+      margin: .75rem;
+    }
+    .skip-link:hover, .skip-link:focus {
+      color: cyan;
+    }
+    .link_border{
+      transition: background-color .6s ease;
+      text-decoration: none;
+      display: flex;
+      padding: .3rem .5rem;
+      border: 3px solid black;
+      border-radius: 15px;
+    }
+    .link_border:hover, .link_border:focus {
+      background-color: cyan;
+    }
+  }
+}
 h2{
   text-align: center;
 }

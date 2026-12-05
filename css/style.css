@@ -81,9 +81,13 @@ img{
     margin: .5rem;
   }
   img{
-    width: 5rem;
+    width: 15rem;
     height: 100%;
-    margin-top: 2rem;
+  }
+  #o-mne-foto{
+    display: flex;
+    flex-direction: column;
+    margin-right: 2rem;
   }
 }
 

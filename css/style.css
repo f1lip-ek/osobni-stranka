@@ -187,24 +187,24 @@ img{
     --section-bg-color: #18181c;
 
     --link-color: #f1f1f3;
-    --link-hover-color: #c084fc;
+    --link-hover-color: #60a5fa;
 
-    --button-bg-hover-color: #6d28d9;
-    --button-border-color: #a855f7;
+    --button-bg-hover-color: #1e3a5f;
+    --button-border-color: #244f98;
 
-    --main-border-color: #a855f7;
+    --main-border-color: #4a226a;
 
-    --projekty-border-color: #6d28d9;
-    --projekty-bg-color: #222228;
+    --projekty-border-color: #838383;
+    --projekty-bg-color: #1e293b;
 
     --header-bg-color: #1f1f26;
 
     --table-header-color: #27272e;
-    --table-out-border-color: #6d28d9;
+    --table-out-border-color: #505050;
     --table-in-border-color: #3f3f46;
 
-    --card-shadow: rgba(0, 0, 0, 0.55);
-    --card-shadow2: rgba(0, 0, 0, 0.35);
+    --card-shadow: rgba(0, 0, 0, 0.2);
+    --card-shadow2: rgba(0, 0, 0);
   }
 }
 

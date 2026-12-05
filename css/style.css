@@ -181,7 +181,30 @@ img{
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg-color: #111114;
+    --text-color: #f1f1f3;
+
+    --section-bg-color: #18181c;
+
+    --link-color: #f1f1f3;
+    --link-hover-color: #c084fc;
+
+    --button-bg-hover-color: #6d28d9;
+    --button-border-color: #a855f7;
+
+    --main-border-color: #a855f7;
+
+    --projekty-border-color: #6d28d9;
+    --projekty-bg-color: #222228;
+
+    --header-bg-color: #1f1f26;
+
+    --table-header-color: #27272e;
+    --table-out-border-color: #6d28d9;
+    --table-in-border-color: #3f3f46;
+
+    --card-shadow: rgba(0, 0, 0, 0.55);
+    --card-shadow2: rgba(0, 0, 0, 0.35);
   }
 }
 

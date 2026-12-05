@@ -6,29 +6,65 @@
 body {
   font-family: Arial, sans-serif;
   font-size: 1rem;
-  color: black;
+  color: var(--text-color);
   line-height: 1.6;
-  background-color: white;
+  background-color: var(--bg-color);
 
   display: grid;
   max-width: 70rem;
   margin: 0 auto;
 
 }
+:root{
+  --bg-color: #ffffff;
+  --text-color: #000000;
+
+  --section-bg-color: #f4f7f5;
+
+  --link-color: #000000;
+  --link-hover-color: #205877;
+
+  --button-bg-hover-color: #c4b5fd;
+  --button-border-color: #000000;
+
+  --main-border-color: #8A2BE2FF;
+
+  --projekty-border-color: #000000;
+  --projekty-bg-color: #ddd6fe;
+
+  --header-bg-color: #d8eadf;
+
+  --table-header-color: #d2d2d2;
+  --table-out-border-color: #000000;
+  --table-in-border-color: rgb(160 160 160);
+
+  --card-shadow: rgba(0, 0, 0, 0.2);
+  --card-shadow2: rgba(0, 0, 0, 0.4);
+}
 a{
   text-decoration: none;
-  color: black;
+  color: var(--link-color);
+}
+.link:hover{
+  text-decoration: underline;
+  color: var(--link-hover-color);
 }
 header, section, footer{
-  border: 3px solid blueviolet;
+  border: 2px solid var(--main-border-color);
   margin: 0 0 2.5rem 0;
   padding: 0 1.5rem 1rem 1.5rem;
+}
+section{
+  background-color: var(--section-bg-color);
 }
 footer{
   margin: 0;
 }
+footer{
+  background-color: var(--header-bg-color);
+}
 .site-header{
-  background-color: forestgreen;
+  background-color: var(--header-bg-color);
 
   #introduction{
     margin: 1rem 5rem 1rem 5rem;
@@ -56,11 +92,11 @@ footer{
   text-decoration: none;
   display: flex;
   padding: .3rem .5rem;
-  border: 3px solid black;
+  border: 3px solid var(--button-border-color);
   border-radius: 15px;
 }
 .link_border:hover, .link_border:focus-visible {
-  background-color: cyan;
+  background-color: var(--button-bg-hover-color);
 }
 h2{
   text-align: center;
@@ -97,9 +133,11 @@ img{
   justify-content: center;
 
   .card{
-    border: 3px solid black;
+    border: 2px solid var(--projekty-border-color);
     padding: .5rem;
     margin: .5rem;
+    background-color: var(--projekty-bg-color);
+    box-shadow: 0 2px 2px 0 var(--card-shadow), 0 3px 5px 0 var(--card-shadow2);
     img{
       display: block;
       margin: .75rem auto 0;
@@ -110,14 +148,14 @@ img{
 #dovednosti{
   text-align: center;
   table{
-    border: 3px solid black;
+    border: 3px solid var(--table-out-border-color);
     border-collapse: collapse;
     margin: .25rem auto;
     thead{
-      background-color: lightgray;
+      background-color: var(--table-header-color);
     }
     th, td {
-      border: 1px solid rgb(160 160 160);
+      border: 1px solid var(--table-in-border-color);
       padding: .75rem;
       text-align: center;
     }

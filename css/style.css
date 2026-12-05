@@ -59,7 +59,7 @@ footer{
   border: 3px solid black;
   border-radius: 15px;
 }
-.link_border:hover, .link_border:focus {
+.link_border:hover, .link_border:focus-visible {
   background-color: cyan;
 }
 h2{

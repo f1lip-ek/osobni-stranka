@@ -185,7 +185,19 @@ img{
 }
 
 @media (min-width: 60em) {
-  /* TODO */
+  body{
+    max-width: 79em;
+    width: 95%;
+  }
+  #o-mne-obsah{
+    flex-direction: row;
+    #o-mne-text{
+      width: 40rem;
+    }
+    #o-mne-foto{
+      margin-right: 2rem;
+    }
+  }
 }
 
 @media (min-width: 80em) {
@@ -198,15 +210,6 @@ img{
     }
     ul{
       flex-direction: row;
-    }
-  }
-  #o-mne-obsah{
-    flex-direction: row;
-    #o-mne-text{
-      width: 40rem;
-    }
-    #o-mne-foto{
-      margin-right: 2rem;
     }
   }
   #projekty-jake{

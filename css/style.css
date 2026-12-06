@@ -183,7 +183,29 @@ img{
 }
 
 @media (min-width: 80em) {
-  /* TODO */
+  body{
+    max-width: 70rem;
+  }
+  .site-header{
+    #introduction{
+      margin: 1rem 5rem 1rem 5rem;
+    }
+    ul{
+      flex-direction: row;
+    }
+  }
+  #o-mne-obsah{
+    flex-direction: row;
+    #o-mne-text{
+      width: 40rem;
+    }
+    #o-mne-foto{
+      margin-right: 2rem;
+    }
+  }
+  #projekty-jake{
+    flex-direction: row;
+  }
 }
 
 @media (prefers-color-scheme: dark) {

@@ -12,7 +12,7 @@ body {
 
   display: grid;
   max-width: 39em;
-  width: 100%;
+  width: 95%;
   margin: 0 auto;
 
 }
@@ -175,7 +175,13 @@ img{
   }
 }
 @media (min-width: 40em) {
-  /* TODO */
+  body{
+    max-width: 59em;
+    width: 95%;
+  }
+  .site-header ul{
+    flex-direction: row;
+  }
 }
 
 @media (min-width: 60em) {

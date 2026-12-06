@@ -248,7 +248,47 @@ img{
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root{
+    --bg-color: #ffffff;
+    --text-color: #000000;
+
+    --section-bg-color: #ffffff;
+
+    --link-color: #000000;
+    --link-hover-color: #0B0080;
+
+    --button-bg-hover-color: #bae6fd;
+    --button-border-color: #000000;
+
+    --main-border-color: #000000;
+
+    --projekty-border-color: #000000;
+    --projekty-bg-color: #ffffff;
+
+    --header-bg-color: #ffffff;
+
+    --table-header-color: #ffffff;
+    --table-out-border-color: #000000;
+    --table-in-border-color: rgb(0 0 0);
+
+    --card-shadow: rgb(0, 0, 0);
+    --card-shadow2: rgb(0, 0, 0);
+  }
+  header, section, footer{
+    border: 8px solid var(--main-border-color);
+  }
+  a, .link_border, .skip-link{
+    text-decoration: underline;
+  }
+  body, header, section, footer, .card{
+    background-image: none;
+  }
+  #dovednosti table{
+    border: 5px solid var(--projekty-border-color);
+    th, td{
+      border: 2px solid var(--table-in-border-color);
+    }
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

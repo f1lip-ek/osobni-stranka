@@ -3,6 +3,9 @@
   margin: 0;
   padding: 0;
 }
+html{
+  scroll-behavior: smooth;
+}
 body {
   font-family: Arial, sans-serif;
   font-size: 1rem;
@@ -144,11 +147,15 @@ img{
     margin: .5rem;
     background-color: var(--projekty-bg-color);
     box-shadow: 0 2px 2px 0 var(--card-shadow), 0 3px 5px 0 var(--card-shadow2);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
     img{
       display: block;
       width: 25rem;
       margin: .75rem auto 0;
     }
+  }
+  .card:hover{
+    transform: translateY(-4px);
   }
 }
 
@@ -321,7 +328,18 @@ img{
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  #projekty-jake .card:hover {
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {

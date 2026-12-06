@@ -248,7 +248,76 @@ img{
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root{
+    --bg-color: #ffffff;
+    --text-color: #000000;
+
+    --section-bg-color: #ffffff;
+
+    --link-color: #000000;
+    --link-hover-color: #0B0080;
+
+    --button-bg-hover-color: #bae6fd;
+    --button-border-color: #000000;
+
+    --main-border-color: #000000;
+
+    --projekty-border-color: #000000;
+    --projekty-bg-color: #ffffff;
+
+    --header-bg-color: #ffffff;
+
+    --table-header-color: #ffffff;
+    --table-out-border-color: #000000;
+    --table-in-border-color: rgb(0 0 0);
+
+    --card-shadow: rgb(0, 0, 0);
+    --card-shadow2: rgb(0, 0, 0);
+  }
+  header, section, footer{
+    border: 6px solid var(--main-border-color);
+  }
+  a, .link_border, .skip-link{
+    text-decoration: underline;
+  }
+  body, header, section, footer, .card{
+    background-image: none;
+  }
+  #dovednosti table{
+    border: 5px solid var(--projekty-border-color);
+    th, td{
+      border: 2px solid var(--table-in-border-color);
+    }
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root{
+    --bg-color: #000000;
+    --text-color: #ffffff;
+
+    --section-bg-color: #000000;
+
+    --link-color: #ffffff;
+    --link-hover-color: #fde047;
+
+    --button-bg-hover-color: #4c1d95;
+    --button-border-color: #ffffff;
+
+    --main-border-color: #ffffff;
+
+    --projekty-border-color: #ffffff;
+    --projekty-bg-color: #000000;
+
+    --header-bg-color: #000000;
+
+    --table-header-color: #000000;
+    --table-out-border-color: #ffffff;
+    --table-in-border-color: #ffffff;
+
+    --card-shadow: #ffffff;
+    --card-shadow2: #ffffff;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -275,7 +275,7 @@ img{
     --card-shadow2: rgb(0, 0, 0);
   }
   header, section, footer{
-    border: 8px solid var(--main-border-color);
+    border: 6px solid var(--main-border-color);
   }
   a, .link_border, .skip-link{
     text-decoration: underline;
@@ -288,6 +288,35 @@ img{
     th, td{
       border: 2px solid var(--table-in-border-color);
     }
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root{
+    --bg-color: #000000;
+    --text-color: #ffffff;
+
+    --section-bg-color: #000000;
+
+    --link-color: #ffffff;
+    --link-hover-color: #fde047;
+
+    --button-bg-hover-color: #4c1d95;
+    --button-border-color: #ffffff;
+
+    --main-border-color: #ffffff;
+
+    --projekty-border-color: #ffffff;
+    --projekty-bg-color: #000000;
+
+    --header-bg-color: #000000;
+
+    --table-header-color: #000000;
+    --table-out-border-color: #ffffff;
+    --table-in-border-color: #ffffff;
+
+    --card-shadow: #ffffff;
+    --card-shadow2: #ffffff;
   }
 }
 

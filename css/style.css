@@ -346,7 +346,20 @@ img{
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root{
+    --projekty-bg-color: #ddd6fe;
+  }
+  #projekty-jake .card {
+    backdrop-filter: none;
+  }
+}
+@media (prefers-reduced-transparency: reduce) and (prefers-color-scheme: dark) {
+  :root{
+    --projekty-bg-color: #1e293b;
+  }
+  #projekty-jake .card {
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {

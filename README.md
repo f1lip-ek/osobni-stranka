@@ -1,5 +1,11 @@
 # Osobní stránka – Filip Zítek
 
+Vlasní osobní webová stránka v HTML a CSS. Podle pravidel WCAG 2.2 úrovně A a AA.
+
+## Pages
+
+[https://f1lip-ek.github.io/osobni-stranka](https://f1lip-ek.github.io/osobni-stranka)
+
 ## Media rules
 
 | Pravidlo | Co se mění | Proč |

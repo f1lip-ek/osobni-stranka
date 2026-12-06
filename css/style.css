@@ -233,7 +233,7 @@ img{
     --main-border-color: #4a226a;
 
     --projekty-border-color: #838383;
-    --projekty-bg-color: #1e293b;
+    --projekty-bg-color: rgba(30, 41, 59, 0.6);
 
     --header-bg-color: #1f1f26;
 
@@ -251,6 +251,9 @@ img{
   img:hover{
     filter: brightness(1);
     transition: filter 1s ease;
+  }
+  #projekty-jake .card{
+    backdrop-filter: blur(6px);
   }
 }
 
@@ -343,7 +346,20 @@ img{
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root{
+    --projekty-bg-color: #ddd6fe;
+  }
+  #projekty-jake .card {
+    backdrop-filter: none;
+  }
+}
+@media (prefers-reduced-transparency: reduce) and (prefers-color-scheme: dark) {
+  :root{
+    --projekty-bg-color: #1e293b;
+  }
+  #projekty-jake .card {
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {

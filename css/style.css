@@ -363,5 +363,15 @@ img{
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  #projekty-jake .card {
+    box-shadow: none;
+    outline: 2px solid CanvasText;
+  }
+  .link_border {
+    border: 3px solid ButtonBorder;
+  }
+  a:focus-visible, .link_border:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
 }

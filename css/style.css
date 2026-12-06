@@ -177,7 +177,6 @@ img{
 @media (min-width: 40em) {
   body{
     max-width: 59em;
-    width: 95%;
   }
   .site-header ul{
     flex-direction: row;
@@ -187,7 +186,6 @@ img{
 @media (min-width: 60em) {
   body{
     max-width: 79em;
-    width: 95%;
   }
   #o-mne-obsah{
     flex-direction: row;
@@ -202,15 +200,10 @@ img{
 
 @media (min-width: 80em) {
   body{
-    max-width: 70rem;
+    max-width: 80rem;
   }
-  .site-header{
-    #introduction{
-      margin: 1rem 5rem 1rem 5rem;
-    }
-    ul{
-      flex-direction: row;
-    }
+  .site-header #introduction{
+    margin: 1rem 5rem 1rem 5rem;
   }
   #projekty-jake{
     flex-direction: row;
@@ -242,7 +235,7 @@ img{
     --table-in-border-color: #3f3f46;
 
     --card-shadow: rgba(0, 0, 0, 0.2);
-    --card-shadow2: rgba(0, 0, 0);
+    --card-shadow2: rgb(0, 0, 0);
   }
   img{
     filter: brightness(0.85);

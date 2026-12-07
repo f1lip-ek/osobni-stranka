@@ -15,7 +15,9 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Například: odkaz „Více“ bez popisu | WAVE | `a1b2c3d` | 2.4.4 |
+| odebrani sticky headeru | kontrola zadani | `59128bf` | -|
+| nefunkcni :focus zamenen za :focus-visible | nefungujici kod, proto kontrola s gemini | `4548308` | -|
+| uvodni text presunut do vlastniho <section> a po postupu se zadanim jsem zjistil ze ma zustat v headeru  | dalsi postup v zadani | `cda0d77` | -|
 
 ## Test media rules
 
